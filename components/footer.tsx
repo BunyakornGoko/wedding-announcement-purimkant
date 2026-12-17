@@ -25,15 +25,15 @@ export function Footer() {
   ]
 
   return (
-    <footer ref={footerRef} className="bg-foreground text-background overflow-hidden relative">
+    <footer ref={footerRef} className="bg-[linear-gradient(180deg,var(--background)_0%,#f6e6d6_45%,#d9e2f1_80%,#b9cdee_100%)] text-foreground overflow-hidden relative">
       {/* Top botanical divider */}
-      <div className="flex items-center justify-center py-8 border-b border-background/10">
+      <div className="flex items-center justify-center py-8 border-b border-foreground/10">
         <div className="flex items-center gap-4">
-          <div className="h-px w-24 bg-background/15" />
-          <svg className="w-8 h-8 text-background/25" viewBox="0 0 40 40" fill="currentColor">
+          <div className="h-px w-24 bg-foreground/15" />
+          <svg className="w-8 h-8 text-foreground/25" viewBox="0 0 40 40" fill="currentColor">
             <path d="M20,4 Q24,10 20,18 Q16,10 20,4 M20,18 Q24,26 20,38 Q16,26 20,18 M4,20 Q10,16 20,20 Q10,24 4,20 M20,20 Q30,16 38,20 Q30,24 20,20" />
           </svg>
-          <div className="h-px w-24 bg-background/15" />
+          <div className="h-px w-24 bg-foreground/15" />
         </div>
       </div>
 
@@ -43,17 +43,17 @@ export function Footer() {
           <div className="mb-3">
             <div className="flex items-center justify-center gap-4">
               <span className="font-serif text-4xl md:text-5xl font-light">ปุริมพัฒน์</span>
-              <Heart className="w-6 h-6 text-background/40 fill-background/15 shrink-0" />
+              <Heart className="w-6 h-6 text-foreground/40 fill-foreground/15 shrink-0" />
               <span className="font-serif text-4xl md:text-5xl font-light">กานต์ธิดา</span>
             </div>
           </div>
 
-          <p className="text-background/40 text-xs tracking-[0.4em] mb-12">
+          <p className="text-foreground/40 text-xs tracking-[0.4em] mb-12">
             19 · 12 · 2026
           </p>
 
           {/* Tagline */}
-          <p className="font-serif text-lg md:text-2xl text-background/70 italic mb-16 max-w-lg mx-auto">
+          <p className="font-serif text-lg md:text-2xl text-foreground/70 italic mb-16 max-w-lg mx-auto">
             ขอบคุณที่มาร่วมแสดงความยินดีและแบ่งปันความสุขกับเรา
           </p>
 
@@ -63,7 +63,7 @@ export function Footer() {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-background/40 text-xs tracking-[0.3em] hover:text-background/70 transition-colors duration-200"
+                className="text-foreground/40 text-xs tracking-[0.3em] hover:text-foreground/70 transition-colors duration-200"
               >
                 {link.label}
               </a>
@@ -72,16 +72,16 @@ export function Footer() {
 
           {/* Bottom line */}
           <div className="flex items-center justify-center gap-4 mb-6">
-            <div className="h-px w-16 bg-background/10" />
-            <svg className="w-5 h-5 text-background/20" viewBox="0 0 30 30" fill="currentColor">
+            <div className="h-px w-16 bg-foreground/10" />
+            <svg className="w-5 h-5 text-foreground/20" viewBox="0 0 30 30" fill="currentColor">
               <ellipse cx="15" cy="8" rx="4" ry="8" />
               <ellipse cx="22" cy="18" rx="4" ry="8" transform="rotate(60 22 18)" />
               <ellipse cx="8" cy="18" rx="4" ry="8" transform="rotate(-60 8 18)" />
             </svg>
-            <div className="h-px w-16 bg-background/10" />
+            <div className="h-px w-16 bg-foreground/10" />
           </div>
 
-          <p className="text-background/20 text-[9px] tracking-[0.25em]">
+          <p className="text-foreground/20 text-[9px] tracking-[0.25em]">
             created by BunyakornGoko
           </p>
         </div>

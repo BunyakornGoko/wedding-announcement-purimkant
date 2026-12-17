@@ -227,10 +227,10 @@ export function EnvelopeQR() {
             <div ref={envelopeRef} className="relative w-44 h-32">
               <div className="absolute inset-0 bg-card border border-primary/30 shadow-md group-hover:shadow-lg transition-shadow duration-300" />
               <svg className="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 176 128">
-                <line x1="0"   y1="128" x2="88" y2="74" stroke="oklch(0.78 0.05 145)" strokeWidth="0.8" opacity="0.6" />
-                <line x1="176" y1="128" x2="88" y2="74" stroke="oklch(0.78 0.05 145)" strokeWidth="0.8" opacity="0.6" />
-                <circle cx="88" cy="104" r="10" fill="none" stroke="oklch(0.45 0.12 145)" strokeWidth="0.7" opacity="0.35" />
-                <circle cx="88" cy="104" r="4"  fill="oklch(0.45 0.12 145)" opacity="0.2" />
+                <line x1="0"   y1="128" x2="88" y2="74" stroke="oklch(0.8 0.05 70)" strokeWidth="0.8" opacity="0.6" />
+                <line x1="176" y1="128" x2="88" y2="74" stroke="oklch(0.8 0.05 70)" strokeWidth="0.8" opacity="0.6" />
+                <circle cx="88" cy="104" r="10" fill="none" stroke="oklch(0.52 0.09 145)" strokeWidth="0.7" opacity="0.35" />
+                <circle cx="88" cy="104" r="4"  fill="oklch(0.52 0.09 145)" opacity="0.2" />
               </svg>
               {/* Flap on trigger button */}
               <div
@@ -238,8 +238,8 @@ export function EnvelopeQR() {
                 style={{
                   height: "55%",
                   clipPath: "polygon(0% 0%, 100% 0%, 50% 78%)",
-                  background: "oklch(0.91 0.025 145)",
-                  borderBottom: "0.8px solid oklch(0.80 0.045 145)",
+                  background: "oklch(0.93 0.03 75)",
+                  borderBottom: "0.8px solid oklch(0.83 0.045 70)",
                 }}
               />
             </div>
@@ -324,13 +324,13 @@ export function EnvelopeQR() {
             >
               <div
                 className="absolute inset-0 border border-primary/30"
-                style={{ background: "oklch(0.97 0.01 145)" }}
+                style={{ background: "oklch(0.98 0.012 80)" }}
               />
               <svg className="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 356 200">
-                <line x1="0"   y1="200" x2="178" y2="112" stroke="oklch(0.80 0.045 145)" strokeWidth="0.8" />
-                <line x1="356" y1="200" x2="178" y2="112" stroke="oklch(0.80 0.045 145)" strokeWidth="0.8" />
-                <circle cx="178" cy="168" r="14"  fill="none" stroke="oklch(0.45 0.12 145)" strokeWidth="0.7" opacity="0.4" />
-                <circle cx="178" cy="168" r="5.5" fill="oklch(0.45 0.12 145)" opacity="0.18" />
+                <line x1="0"   y1="200" x2="178" y2="112" stroke="oklch(0.83 0.045 70)" strokeWidth="0.8" />
+                <line x1="356" y1="200" x2="178" y2="112" stroke="oklch(0.83 0.045 70)" strokeWidth="0.8" />
+                <circle cx="178" cy="168" r="14"  fill="none" stroke="oklch(0.52 0.09 145)" strokeWidth="0.7" opacity="0.4" />
+                <circle cx="178" cy="168" r="5.5" fill="oklch(0.52 0.09 145)" opacity="0.18" />
               </svg>
               <div
                 style={{
@@ -349,8 +349,8 @@ export function EnvelopeQR() {
                   className="absolute inset-0"
                   style={{
                     clipPath: "polygon(0% 0%, 100% 0%, 50% 82%)",
-                    background: "oklch(0.91 0.025 145)",
-                    borderBottom: "0.8px solid oklch(0.80 0.045 145)",
+                    background: "oklch(0.93 0.03 75)",
+                    borderBottom: "0.8px solid oklch(0.83 0.045 70)",
                     backfaceVisibility: "hidden",
                     WebkitBackfaceVisibility: "hidden",
                   }}
@@ -359,7 +359,7 @@ export function EnvelopeQR() {
                   className="absolute inset-0"
                   style={{
                     clipPath: "polygon(0% 100%, 100% 100%, 50% 18%)",
-                    background: "oklch(0.95 0.015 145)",
+                    background: "oklch(0.96 0.02 75)",
                     transform: "rotateX(180deg)",
                     backfaceVisibility: "hidden",
                     WebkitBackfaceVisibility: "hidden",

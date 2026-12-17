@@ -29,7 +29,7 @@ export function EventDetails() {
   ]
 
   return (
-    <section id="details" ref={sectionRef} className="py-24 md:py-36 bg-secondary/25">
+    <section id="details" ref={sectionRef} className="py-24 md:py-36 bg-gradient-to-b from-background via-secondary/25 to-background">
       <div className="container mx-auto px-4">
         {/* Section header */}
         <div className={`text-center mb-20 transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
