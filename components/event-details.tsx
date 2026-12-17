@@ -18,18 +18,14 @@ export function EventDetails() {
   }, [])
 
   const scheduleItems = [
-    { time: "14:30", title: "เจ้าบ่าวเจ้าสาวเตรียมพร้อม", titleEn: "Bride & Groom Preparation" },
-    { time: "16:00", title: "พิธีแห่ขันหมาก", titleEn: "Khan Mak Procession" },
-    { time: "16:10", title: "พิธีสู่ขอ · ปูเรียงสินสอด · สวมแหวนหมั้น", titleEn: "Engagement Ceremony" },
-    { time: "16:20", title: "ยกน้ำชา", titleEn: "Tea Ceremony" },
-    { time: "17:20", title: "เจ้าบ่าวเจ้าสาวเปลี่ยนชุด", titleEn: "Outfit Change" },
-    { time: "18:00", title: "เปิดไลน์อาหาร (บุฟเฟต์)", titleEn: "Buffet Opens" },
-    { time: "18:30", title: "เปิดตัวเข้างาน", titleEn: "Grand Entrance" },
-    { time: "18:45", title: "สัมภาษณ์พูดคุย", titleEn: "Interview & Speech" },
-    { time: "18:50", title: "พิธีรดน้ำต้นไม้", titleEn: "Plant Watering Ceremony" },
-    { time: "19:00", title: "โยนช่อดอกไม้", titleEn: "Bouquet Toss" },
-    { time: "19:10", title: "เจ้าบ่าวเจ้าสาวกล่าวขอบคุณแขก", titleEn: "Thank You Speech" },
-    { time: "19:20 – 22:00", title: "งานเลี้ยงฉลอง", titleEn: "Reception Party" },
+    { group: "พิธีเช้า", time: "14:49", title: "แห่ขันหมาก", titleEn: "Khan Mak Procession" },
+    { group: "พิธีเช้า", time: "15:09", title: "พิธีสวมแหวนหมั้น", titleEn: "Engagement Ceremony" },
+    { group: "พิธีเช้า", time: "15:39", title: "พิธียกน้ำชา", titleEn: "Tea Ceremony" },
+    { group: "พิธีเช้า", time: "16:00", title: "ถ่ายภาพร่วมกัน", titleEn: "Group Photos" },
+    { group: "พิธีเย็น", time: "17:00", title: "เริ่มลงทะเบียน", titleEn: "Registration" },
+    { group: "พิธีเย็น", time: "18:00", title: "รับประทานอาหาร", titleEn: "Dinner" },
+    { group: "พิธีเย็น", time: "19:45", title: "พิธีตัดเค้ก", titleEn: "Cake Cutting" },
+    { group: "พิธีเย็น", time: "20:00", title: "โยนช่อดอกไม้", titleEn: "Bouquet Toss" },
   ]
 
   return (
@@ -82,7 +78,7 @@ export function EventDetails() {
                 </div>
                 <div className="flex items-center gap-3 text-foreground/60 text-sm">
                   <Clock className="w-4 h-4 text-primary/70 shrink-0" />
-                  <span>เริ่มเวลา 14:30 น.</span>
+                  <span>เริ่มเวลา 14:49 น.</span>
                 </div>
               </div>
 
@@ -117,7 +113,13 @@ export function EventDetails() {
 
               <div className="space-y-0">
                 {scheduleItems.map((item, index) => (
-                  <div key={index} className="flex gap-4">
+                  <div key={index}>
+                  {item.group !== scheduleItems[index - 1]?.group && (
+                    <p className={`inline-block bg-primary/10 text-primary text-xs font-medium tracking-wider px-3 py-1 mb-3 ${index > 0 ? "mt-3" : ""}`}>
+                      {item.group}
+                    </p>
+                  )}
+                  <div className="flex gap-4">
                     {/* Timeline dot + line */}
                     <div className="flex flex-col items-center pt-1 shrink-0">
                       <div className="w-2 h-2 rounded-full bg-primary/50 shrink-0" />
@@ -131,6 +133,7 @@ export function EventDetails() {
                       <h4 className="font-serif text-base text-foreground leading-snug">{item.title}</h4>
                       <p className="text-muted-foreground/55 text-[10px] tracking-wider">{item.titleEn}</p>
                     </div>
+                  </div>
                   </div>
                 ))}
               </div>

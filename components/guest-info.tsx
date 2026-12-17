@@ -27,7 +27,7 @@ export function GuestInfo() {
       icon: Camera,
       title: "แฮชแท็ก",
       titleEn: "HASHTAG",
-      description: "#KringGateWedding2026",
+      description: "#gatekringweddingday",
     },
     {
       icon: Gift,
