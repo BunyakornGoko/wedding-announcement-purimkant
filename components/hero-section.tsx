@@ -30,7 +30,7 @@ export function HeroSection() {
   return (
     <section
       id="home"
-      className="relative h-[100svh] min-h-[640px] overflow-hidden bg-[linear-gradient(180deg,#b9cdee_0%,#d3dff1_18%,#efe3dc_30%,#f7e4cd_42%,#f9ecd9_100%)]"
+      className="relative flex flex-col min-h-[100svh] md:h-[100svh] md:min-h-[640px] overflow-hidden bg-[linear-gradient(180deg,#b9cdee_0%,#d3dff1_18%,#efe3dc_30%,#f7e4cd_42%,#f9ecd9_100%)]"
     >
       {/* String lights */}
       <svg
@@ -58,7 +58,7 @@ export function HeroSection() {
 
       {/* Watercolor scene */}
       <div
-        className="absolute inset-x-0 bottom-0 h-[48%] md:h-[70%]"
+        className="relative order-last mt-auto w-full aspect-square md:absolute md:inset-x-0 md:bottom-0 md:aspect-auto md:h-[70%]"
         style={{
           maskImage: "linear-gradient(to bottom, transparent 0%, black 10%)",
           WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, black 10%)",
@@ -96,7 +96,7 @@ export function HeroSection() {
       ))}
 
       {/* Text */}
-      <div className="relative z-10 h-full flex flex-col items-center text-center text-foreground px-6 pt-[max(6rem,11vh)] md:pt-[7vh]">
+      <div className="relative z-10 md:h-full flex flex-col items-center text-center text-foreground px-6 pt-24 md:pt-[7vh]">
         <p className="text-[10px] md:text-xs tracking-[0.2em] md:tracking-[0.35em] text-foreground/60 mb-3 md:mb-4" style={reveal(2, 10)}>
           ขอเรียนเชิญร่วมเป็นเกียรติในงานมงคลสมรส
         </p>
