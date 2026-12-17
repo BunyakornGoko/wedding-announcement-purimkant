@@ -1,6 +1,7 @@
 import { HeroSection } from "@/components/hero-section"
 import { CountdownTimer } from "@/components/countdown-timer"
 import { CoupleSection } from "@/components/couple-section"
+import { GallerySection } from "@/components/gallery-section"
 import { EventDetails } from "@/components/event-details"
 import { GuestInfo } from "@/components/guest-info"
 import { EnvelopeQR } from "@/components/envelope-qr"
@@ -14,6 +15,7 @@ export default function WeddingPage() {
       <HeroSection />
       <CountdownTimer targetDate={weddingDate} />
       <CoupleSection />
+      <GallerySection />
       <EventDetails />
       <GuestInfo />
       <EnvelopeQR />
